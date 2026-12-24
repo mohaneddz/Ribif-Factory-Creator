@@ -5,6 +5,8 @@
   RIBIF - Industrial Investment Platform
 </h1>
 
+**Documentation:** [docs.mohaned.space/ribif](https://docs.mohaned.space/ribif)
+
 RIBIF is an end-to-end industrial project intelligence platform that transforms technical machine/material documentation into a complete virtual factory decision package.  
 The platform combines technical extraction, procurement intelligence, financial simulation, and operational visualization in one workflow.
 
